@@ -11,6 +11,23 @@ context("OSD Parsing")
 
 ## NOTE: the first line must be "TYPICAL PEDON"
 
+test_that("OSD descriptor parsing preserves qualifiers and primary structure", {
+  lines <- strsplit("TYPICAL PEDON: Test soil.
+
+A--0 to 10 cm; loam; weak fine granular structure parting to strong coarse angular blocky structure; slightly hard, very friable, very firm, very weakly cemented.
+
+B--10 to 20 cm; loam; weak fine granular structure parting to strong coarse angular blocky structure; slightly hard, very friable, extremely firm, extremely weakly cemented.
+
+C--20 to 30 cm; loam; weak fine granular structure parting to strong coarse angular blocky structure; slightly hard, very friable, very weakly cemented.", split = "\n")[[1]]
+
+  z <- SoilKnowledgeBase:::.extractHzData(lines)
+
+  expect_equal(z$dry_rupture, c("slightly hard", "slightly hard", "slightly hard"))
+  expect_equal(z$moist_rupture, c("very firm", "extremely firm", "very friable"))
+  expect_equal(z$coherence, c("very weakly cemented", "extremely weakly cemented", "very weakly cemented"))
+  expect_equal(z$structure, c("weak fine granular", "weak fine granular", "weak fine granular"))
+})
+
 
 test_that("neutral hue specified without chroma", {
   
