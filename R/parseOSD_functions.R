@@ -270,9 +270,8 @@
 }
 
 .parse_rupture_cem <- function(x) {
-  match <- regexpr("\\b(non|extremely weakly|very weakly|weakly|moderately|very strongly|strongly) (cemented|coherent)\\b", x, ignore.case = TRUE, perl = TRUE)
-  cementation <- ifelse(match > 0, substring(x, pmax(match, 1), match + attr(match, "match.length") - 1), "")
-  cementation[cementation == ""] <- NA_character_
+  matches <- regmatches(x, gregexpr("\\b(non|extremely weakly|very weakly|weakly|moderately|very strongly|strongly) (cemented|coherent)\\b", x, ignore.case = TRUE, perl = TRUE))
+  cementation <- vapply(matches, function(m) if (length(m)) tail(m, 1) else NA_character_, character(1))
   cementation <- ifelse(is.na(cementation), gsub(".*(indurated).*|.*", "\\1", x, ignore.case = TRUE), cementation)
   .zerochar_to_na(cementation)
 }

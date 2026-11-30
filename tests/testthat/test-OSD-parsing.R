@@ -28,6 +28,18 @@ C--20 to 30 cm; loam; weak fine granular structure parting to strong coarse angu
   expect_equal(z$structure, c("weak fine granular", "weak fine granular", "weak fine granular"))
 })
 
+test_that("cementation ranges select the last descriptor", {
+  expect_equal(
+    SoilKnowledgeBase:::.parse_rupture_cem("weakly cemented to moderately cemented fanglomerate"),
+    "moderately cemented"
+  )
+
+  expect_equal(
+    SoilKnowledgeBase:::.parse_rupture_cem("weakly coherent to moderately coherent"),
+    "moderately coherent"
+  )
+})
+
 
 test_that("neutral hue specified without chroma", {
   
