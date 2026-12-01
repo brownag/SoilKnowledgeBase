@@ -1,6 +1,9 @@
 ## Soil Knowledge Base
-[![refresh-extdata](https://github.com/ncss-tech/SoilKnowledgeBase/actions/workflows/refresh-extdata.yml/badge.svg)](https://github.com/ncss-tech/SoilKnowledgeBase/actions/workflows/refresh-extdata.yml)
-[![R-CMD-check](https://github.com/ncss-tech/SoilKnowledgeBase/actions/workflows/R-CMD-check.yml/badge.svg)](https://github.com/ncss-tech/SoilKnowledgeBase/actions/workflows/R-CMD-check.yml)
+
+[![refresh
+inst/extdata](https://github.com/brownag/SoilKnowledgeBase/workflows/refresh-extdata/badge.svg)](https://github.com/brownag/SoilKnowledgeBase/actions?query=workflow%3Arefresh-extdata)
+[![R build
+status](https://github.com/brownag/SoilKnowledgeBase/workflows/R-CMD-check/badge.svg)](https://github.com/brownag/SoilKnowledgeBase/actions)
 [![html-docs](https://img.shields.io/badge/docs-HTML-informational)](https://ncss-tech.github.io/SoilKnowledgeBase/)
 
 A soil “knowledge base” centered around the **National Cooperative Soil
