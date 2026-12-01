@@ -82,7 +82,7 @@
         "moist_value": 3,
         "moist_chroma": 4,
         "texture_class": "loam",
-        "structure": "moderate fine and very fine granular structure; soft, friable; common very fine granular",
+        "structure": "moderate fine and very fine granular",
         "dry_rupture": "soft",
         "moist_rupture": "friable",
         "coherence": "NA",

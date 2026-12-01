@@ -176,7 +176,7 @@
         "texture_class": "sandy loam",
         "structure": "massive",
         "dry_rupture": "soft",
-        "moist_rupture": "friable",
+        "moist_rupture": "very friable",
         "coherence": "NA",
         "cf_class": "NA",
         "pH": 8.4,

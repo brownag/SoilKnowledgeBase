@@ -84,7 +84,7 @@
         "texture_class": "loam",
         "structure": "strong fine and very fine subangular blocky",
         "dry_rupture": "soft",
-        "moist_rupture": "friable",
+        "moist_rupture": "very friable",
         "coherence": "NA",
         "cf_class": "NA",
         "pH": 5.6,

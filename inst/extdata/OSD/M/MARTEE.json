@@ -107,7 +107,7 @@
         "texture_class": "loamy coarse sand",
         "structure": "weak coarse subangular blocky",
         "dry_rupture": "soft",
-        "moist_rupture": "friable",
+        "moist_rupture": "very friable",
         "coherence": "NA",
         "cf_class": "very bouldery",
         "pH": 6.3,

@@ -129,7 +129,7 @@
         "moist_chroma": 2,
         "texture_class": "clay loam",
         "structure": "massive",
-        "dry_rupture": "hard",
+        "dry_rupture": "very hard",
         "moist_rupture": "firm",
         "coherence": "NA",
         "cf_class": "NA",

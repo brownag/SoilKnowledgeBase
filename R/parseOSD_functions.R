@@ -251,19 +251,29 @@
 }
 
 .parse_structure <- function(x) {
-  .zerochar_to_na(gsub(".*(weak|moderate|strong) (very fine|very thin|fine|thin|medium|coarse|thick|very coarse|very thick|extremely coarse) (.*) structure.*|.*(massive).*|.*(single grain).*|.*", "\\1 \\2 \\3\\4\\5", x, ignore.case = TRUE))
+  match <- regexpr("(weak|moderate|strong) (very fine|very thin|fine|thin|medium|coarse|thick|very coarse|very thick|extremely coarse) .*? structure", x, ignore.case = TRUE, perl = TRUE)
+  structure <- ifelse(match > 0, substring(x, pmax(match, 1), match + attr(match, "match.length") - 1), "")
+  structure <- sub(" structure$", "", structure, ignore.case = TRUE)
+  structure[structure == ""] <- NA_character_
+  structure <- ifelse(is.na(structure), gsub(".*(massive).*|.*(single grain).*|.*", "\\1\\2", x, ignore.case = TRUE), structure)
+  .zerochar_to_na(structure)
 }
 
 .parse_rupture_dry <- function(x) {
-  .zerochar_to_na(gsub(".*(loose|soft|slightly hard|moderately hard|hard|very hard|extremely hard|rigid|very rigid).*|.*", "\\1", x, ignore.case = TRUE))
+  matches <- regmatches(x, gregexpr("\\b(loose|soft|slightly hard|moderately hard|very hard|extremely hard|hard|very rigid|rigid)\\b", x, ignore.case = TRUE, perl = TRUE))
+  .zerochar_to_na(vapply(matches, function(m) if (length(m)) tail(m, 1) else NA_character_, character(1)))
 }
 
 .parse_rupture_moist <- function(x) {
-  .zerochar_to_na(gsub(".*(loose|very friable|friable|firm|very firm|extremely firm|slightly rigid|rigid|very rigid).*|.*", "\\1", x, ignore.case = TRUE))
+  matches <- regmatches(x, gregexpr("\\b(very friable|friable|extremely firm|very firm|firm|loose|slightly rigid|very rigid|rigid)\\b", x, ignore.case = TRUE, perl = TRUE))
+  .zerochar_to_na(vapply(matches, function(m) if (length(m)) tail(m, 1) else NA_character_, character(1)))
 }
 
 .parse_rupture_cem <- function(x) {
-  .zerochar_to_na(gsub(".*(non|extremely weakly|very weakly|weakly|moderately|strongly|very strongly) (cemented|coherent).*|.*(indurated).*|.*", "\\1 \\2\\3", x, ignore.case = TRUE))
+  matches <- regmatches(x, gregexpr("\\b(non|extremely weakly|very weakly|weakly|moderately|very strongly|strongly) (cemented|coherent)\\b", x, ignore.case = TRUE, perl = TRUE))
+  cementation <- vapply(matches, function(m) if (length(m)) tail(m, 1) else NA_character_, character(1))
+  cementation <- ifelse(is.na(cementation), gsub(".*(indurated).*|.*", "\\1", x, ignore.case = TRUE), cementation)
+  .zerochar_to_na(cementation)
 }
 
 ######## extract SPC-style data.frames ########

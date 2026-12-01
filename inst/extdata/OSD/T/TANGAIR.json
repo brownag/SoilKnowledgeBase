@@ -152,7 +152,7 @@
         "moist_chroma": 2,
         "texture_class": "sand",
         "structure": "single grain",
-        "dry_rupture": "hard",
+        "dry_rupture": "very hard",
         "moist_rupture": "loose",
         "coherence": "NA",
         "cf_class": "NA",

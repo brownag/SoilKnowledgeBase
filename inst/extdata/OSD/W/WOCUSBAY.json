@@ -221,7 +221,7 @@
         "moist_chroma": 6,
         "texture_class": "coarse sandy loam",
         "structure": "massive",
-        "dry_rupture": "hard",
+        "dry_rupture": "slightly hard",
         "moist_rupture": "friable",
         "coherence": "moderately cemented",
         "cf_class": "gravelly",

@@ -106,7 +106,7 @@
         "moist_chroma": 3,
         "texture_class": "clay loam",
         "structure": "moderate fine angular blocky",
-        "dry_rupture": "hard",
+        "dry_rupture": "very hard",
         "moist_rupture": "firm",
         "coherence": "NA",
         "cf_class": "extremely gravelly",

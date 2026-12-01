@@ -84,7 +84,7 @@
         "texture_class": "sandy clay loam",
         "structure": "weak medium prismatic",
         "dry_rupture": "hard",
-        "moist_rupture": "friable",
+        "moist_rupture": "very friable",
         "coherence": "NA",
         "cf_class": "NA",
         "pH": "NA",

@@ -130,7 +130,7 @@
         "texture_class": "clay",
         "structure": "moderate medium and coarse prismatic",
         "dry_rupture": "soft",
-        "moist_rupture": "firm",
+        "moist_rupture": "very firm",
         "coherence": "NA",
         "cf_class": "very cobbly",
         "pH": 5.2,

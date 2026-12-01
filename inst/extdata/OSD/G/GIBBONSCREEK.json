@@ -82,7 +82,7 @@
         "moist_value": 6,
         "moist_chroma": 2,
         "texture_class": "clay loam",
-        "structure": "weak fine platy",
+        "structure": "weak fine granular and weak fine platy",
         "dry_rupture": "hard",
         "moist_rupture": "firm",
         "coherence": "weakly cemented",
