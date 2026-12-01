@@ -175,7 +175,7 @@
         "moist_chroma": 3,
         "texture_class": "silt loam",
         "structure": "weak very coarse prismatic",
-        "dry_rupture": "hard",
+        "dry_rupture": "slightly hard",
         "moist_rupture": "NA",
         "coherence": "NA",
         "cf_class": "NA",

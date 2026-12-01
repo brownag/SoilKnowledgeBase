@@ -222,7 +222,7 @@
         "texture_class": "clay",
         "structure": "weak very fine and fine subangular blocky",
         "dry_rupture": "soft",
-        "moist_rupture": "friable",
+        "moist_rupture": "very friable",
         "coherence": "NA",
         "cf_class": "NA",
         "pH": "NA",

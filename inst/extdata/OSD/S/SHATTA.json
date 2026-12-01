@@ -197,7 +197,7 @@
         "moist_value": 5,
         "moist_chroma": 6,
         "texture_class": "loam",
-        "structure": "moderate medium coarse angular blocky",
+        "structure": "moderate coarse prismatic",
         "dry_rupture": "soft",
         "moist_rupture": "firm",
         "coherence": "NA",

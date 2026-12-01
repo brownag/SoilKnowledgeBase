@@ -105,7 +105,7 @@
         "moist_value": 5,
         "moist_chroma": 8,
         "texture_class": "clay",
-        "structure": "weak medium subangular blocky",
+        "structure": "moderate coarse prismatic breaking to weak medium subangular blocky",
         "dry_rupture": "hard",
         "moist_rupture": "firm",
         "coherence": "NA",

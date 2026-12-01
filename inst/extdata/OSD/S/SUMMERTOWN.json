@@ -221,7 +221,7 @@
         "moist_chroma": 4,
         "texture_class": "loamy coarse sand",
         "structure": "massive",
-        "dry_rupture": "hard",
+        "dry_rupture": "very hard",
         "moist_rupture": "firm",
         "coherence": "NA",
         "cf_class": "extremely stony",

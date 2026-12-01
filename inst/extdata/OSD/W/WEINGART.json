@@ -84,7 +84,7 @@
         "texture_class": "clay loam",
         "structure": "moderate very thin platy",
         "dry_rupture": "soft",
-        "moist_rupture": "friable",
+        "moist_rupture": "very friable",
         "coherence": "NA",
         "cf_class": "NA",
         "pH": 5.9,

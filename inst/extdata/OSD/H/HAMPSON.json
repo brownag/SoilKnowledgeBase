@@ -244,7 +244,7 @@
         "moist_chroma": 2,
         "texture_class": "silty clay loam",
         "structure": "weak very thick platy",
-        "dry_rupture": "hard",
+        "dry_rupture": "extremely hard",
         "moist_rupture": "firm",
         "coherence": "NA",
         "cf_class": "NA",

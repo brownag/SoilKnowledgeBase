@@ -106,7 +106,7 @@
         "moist_chroma": 2,
         "texture_class": "clay",
         "structure": "weak coarse prismatic",
-        "dry_rupture": "hard",
+        "dry_rupture": "extremely hard",
         "moist_rupture": "NA",
         "coherence": "NA",
         "cf_class": "NA",

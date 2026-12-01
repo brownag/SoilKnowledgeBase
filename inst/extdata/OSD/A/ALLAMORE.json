@@ -83,7 +83,7 @@
         "moist_chroma": 3,
         "texture_class": "sand",
         "structure": "weak very fine subangular blocky",
-        "dry_rupture": "hard",
+        "dry_rupture": "slightly hard",
         "moist_rupture": "friable",
         "coherence": "NA",
         "cf_class": "very cobbly",
