@@ -13,12 +13,15 @@ create_KST13 <- function(...) {
   if (!is.null(args[["download_pdf"]])) {
     download_pdf <- args[["download_pdf"]]
   }
+  download_requested <- isTRUE(suppressWarnings(as.logical(download_pdf))) ||
+    identical(as.character(download_pdf), "ifneeded")
 
   keep_pdf <- FALSE
   if (!is.null(args[["keep_pdf"]])) {
     keep_pdf <- args[["keep_pdf"]]
   }
 
+  fallback_warning_emitted <- FALSE
   attempt <- try({
     languages <- c("EN") #, "SP") # No spanish language 13th edition currently available
 
@@ -41,11 +44,16 @@ create_KST13 <- function(...) {
         language = language,
         edition = "13th",
       )) {
-        message('No PDF input available!')
+        message("KST PDF refresh failed; checking the cached text snapshot.")
         if (!file.exists(pdftxtfile)) {
-          message('No pdftotext output available!')
-          # graceful failure
-          return(TRUE)
+          stop('No cached KST text snapshot available!')
+        }
+        if (download_requested && !fallback_warning_emitted) {
+          warning(
+            "Using cached KST 13th edition text snapshot(s); data may be out of date.",
+            call. = FALSE
+          )
+          fallback_warning_emitted <- TRUE
         }
       }
 

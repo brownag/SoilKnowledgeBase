@@ -13,12 +13,15 @@ create_KST <- function(...) {
   if (!is.null(args[["download_pdf"]])) {
     download_pdf <- args[["download_pdf"]]
   }
+  download_requested <- isTRUE(suppressWarnings(as.logical(download_pdf))) ||
+    identical(as.character(download_pdf), "ifneeded")
 
   keep_pdf <- FALSE
   if (!is.null(args[["keep_pdf"]])) {
     keep_pdf <- args[["keep_pdf"]]
   }
 
+  fallback_warning_emitted <- FALSE
   attempt <- try({
     languages <- c("EN", "SP")
 
@@ -41,11 +44,16 @@ create_KST <- function(...) {
              keep_pdf = keep_pdf,
              language = language
             )) {
-          message('No PDF input available!')
+          message("KST PDF refresh failed; checking the cached text snapshot.")
           if (!file.exists(pdftxtfile)) {
-            message('No pdftotext output available!')
-            # graceful failure
-            return(TRUE)
+            stop('No cached KST text snapshot available!')
+          }
+          if (download_requested && !fallback_warning_emitted) {
+            warning(
+              "Using cached KST 12th edition text snapshot(s); data may be out of date.",
+              call. = FALSE
+            )
+            fallback_warning_emitted <- TRUE
           }
         }
 
@@ -551,9 +559,11 @@ download_KST <- function(outpath = "./inst/extdata",
                          language = "EN",
                          edition = "12th",
                          ...) {
-  # create output path
-  if (!dir.exists(file.path(outpath, "KST"))) {
-    dir.create(file.path(outpath, "KST"), "KST", recursive = TRUE)
+  kst_dir <- file.path(outpath, "KST")
+  if (!dir.exists(kst_dir) &&
+      !dir.create(kst_dir, showWarnings = FALSE, recursive = TRUE)) {
+    message("Could not create KST output directory: ", kst_dir)
+    return(FALSE)
   }
 
   if (edition == "12th") {
@@ -570,39 +580,87 @@ download_KST <- function(outpath = "./inst/extdata",
     fn <- sprintf("2022_KST_%s.pdf", language)
   }
 
-
-  if (as.character(download_pdf) == "ifneeded") {
-    download_pdf <- !file.exists(fn)
-  }
-
-  if (as.logical(download_pdf)) {
-    message("Downloading ", yhref, "...")
-    curl::curl_download(yhref, destfile = fn, handle = .SKB_curl_handle(), ...)
-  }
-
-  if (file.exists(fn)) {
-    # txt <- pdftools::pdf_text(fn)
-    message("Running pdftotext on ", fn, "...")
-    system(sprintf("pdftotext -raw -nodiag %s", fn))
+  download_pdf <- if (as.character(download_pdf) == "ifneeded") {
+    !file.exists(fn)
   } else {
+    isTRUE(as.logical(download_pdf))
+  }
+
+  tmp_dir <- tempfile("KST-")
+  if (!dir.create(tmp_dir)) {
+    message("Could not create a temporary directory for KST processing.")
+    return(FALSE)
+  }
+  on.exit(unlink(tmp_dir, recursive = TRUE), add = TRUE)
+
+  pdf_path <- fn
+  if (download_pdf) {
+    pdf_path <- file.path(tmp_dir, fn)
+    message("Downloading ", yhref, "...")
+    download_result <- tryCatch(
+      curl::curl_download(yhref, destfile = pdf_path, handle = .SKB_curl_handle(), ...),
+      error = function(e) e
+    )
+    if (inherits(download_result, "error")) {
+      message("KST PDF download failed: ", conditionMessage(download_result))
+      return(FALSE)
+    }
+  }
+
+  if (!file.exists(pdf_path)) {
     message(fn, " does not exist!")
-    return(file.exists(fn))
+    return(FALSE)
   }
 
-  if (keep_pdf) {
-    file.copy(fn, file.path(outpath, "KST", fn))
+  txt_name <- sub("\\.pdf$", ".txt", fn)
+  txt_path <- file.path(tmp_dir, txt_name)
+  message("Running pdftotext on ", fn, "...")
+  conversion_status <- tryCatch(
+    system2("pdftotext", args = c("-raw", "-nodiag", shQuote(pdf_path), shQuote(txt_path))),
+    error = function(e) {
+      message("KST PDF conversion failed: ", conditionMessage(e))
+      NA_integer_
+    }
+  )
+  if (is.na(conversion_status) || conversion_status != 0L || !file.exists(txt_path)) {
+    message("Could not create text from ", fn, "; retaining the cached snapshot.")
+    return(FALSE)
   }
-  file.remove(fn)
 
-  of <- gsub("\\.pdf",".txt", fn)
-  if (file.exists(of)) {
-    op <- file.path(outpath, "KST", of)
-
-    writeLines(readLines(of, warn = FALSE), con = op)
-    return(file.exists(op))
+  content <- tryCatch(readLines(txt_path, warn = FALSE), error = function(e) NULL)
+  if (is.null(content) || !.valid_KST_text_snapshot(content, language, edition)) {
+    message("KST chapter markers did not validate for ", fn, "; retaining the cached snapshot.")
+    return(FALSE)
   }
-  message(of, " does not exist!")
-  return(FALSE)
+
+  if (keep_pdf)
+    file.copy(pdf_path, file.path(kst_dir, fn), overwrite = TRUE)
+
+  if (!file.copy(txt_path, file.path(kst_dir, txt_name), overwrite = TRUE)) {
+    message("Could not save ", txt_name, "; retaining the cached snapshot.")
+    return(FALSE)
+  }
+
+  TRUE
+}
+
+.valid_KST_text_snapshot <- function(content, language, edition) {
+  markers <- get_chapter_markers(language = language, edition = edition)
+  if (!length(markers))
+    return(FALSE)
+
+  valid_markers <- vapply(markers, function(marker) {
+    page <- suppressWarnings(as.numeric(first_match_to_page(marker, content)))
+    if (length(page) != 1L || is.na(page))
+      return(FALSE)
+
+    tryCatch({
+      index <- suppressWarnings(page_to_index(content, page))
+      length(index) == 1L && !is.na(index)
+    }, error = function(e) FALSE)
+  }, logical(1))
+
+  all(valid_markers)
 }
 
 get_page_breaks <- function(content) {
