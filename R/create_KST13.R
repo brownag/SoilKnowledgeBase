@@ -13,6 +13,8 @@ create_KST13 <- function(...) {
   if (!is.null(args[["download_pdf"]])) {
     download_pdf <- args[["download_pdf"]]
   }
+  download_requested <- isTRUE(suppressWarnings(as.logical(download_pdf))) ||
+    identical(as.character(download_pdf), "ifneeded")
 
   keep_pdf <- FALSE
   if (!is.null(args[["keep_pdf"]])) {
@@ -35,18 +37,18 @@ create_KST13 <- function(...) {
       # TODO: check version?
 
       # download PDF, convert to TXT and put in inst/extdata
-      if (!download_KST(
-        download_pdf = download_pdf,
-        keep_pdf = keep_pdf,
-        language = language,
-        edition = "13th",
+      if (!.kst_snapshot_available(
+        download_succeeded = download_KST(
+          download_pdf = download_pdf,
+          keep_pdf = keep_pdf,
+          language = language,
+          edition = "13th"
+        ),
+        snapshot_path = pdftxtfile,
+        download_requested = download_requested,
+        edition = "13th"
       )) {
-        message('No PDF input available!')
-        if (!file.exists(pdftxtfile)) {
-          message('No pdftotext output available!')
-          # graceful failure
-          return(TRUE)
-        }
+        stop("No cached KST text snapshot available!")
       }
 
       # # use pdftotext to extract text+metadata from Keys PDF
