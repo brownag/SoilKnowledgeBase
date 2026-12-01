@@ -21,7 +21,6 @@ create_KST <- function(...) {
     keep_pdf <- args[["keep_pdf"]]
   }
 
-  fallback_warning_emitted <- FALSE
   attempt <- try({
     languages <- c("EN", "SP")
 
@@ -39,22 +38,17 @@ create_KST <- function(...) {
                           # TODO: check version?
 
         # download PDF, convert to TXT and put in inst/extdata
-        if (!download_KST(
-             download_pdf = download_pdf,
-             keep_pdf = keep_pdf,
-             language = language
-            )) {
-          message("KST PDF refresh failed; checking the cached text snapshot.")
-          if (!file.exists(pdftxtfile)) {
-            stop('No cached KST text snapshot available!')
-          }
-          if (download_requested && !fallback_warning_emitted) {
-            warning(
-              "Using cached KST 12th edition text snapshot(s); data may be out of date.",
-              call. = FALSE
-            )
-            fallback_warning_emitted <- TRUE
-          }
+        if (!.kst_snapshot_available(
+          download_succeeded = download_KST(
+            download_pdf = download_pdf,
+            keep_pdf = keep_pdf,
+            language = language
+          ),
+          snapshot_path = pdftxtfile,
+          download_requested = download_requested,
+          edition = "12th"
+        )) {
+          stop("No cached KST text snapshot available!")
         }
 
         # # use pdftotext to extract text+metadata from Keys PDF
@@ -661,6 +655,27 @@ download_KST <- function(outpath = "./inst/extdata",
   }, logical(1))
 
   all(valid_markers)
+}
+
+.kst_snapshot_available <- function(download_succeeded, snapshot_path,
+                                    download_requested, edition) {
+  if (isTRUE(download_succeeded) && file.exists(snapshot_path))
+    return(TRUE)
+
+  if (!file.exists(snapshot_path))
+    return(FALSE)
+
+  if (download_requested) {
+    warning(
+      sprintf(
+        "Using cached KST %s edition text snapshot; data may be out of date.",
+        edition
+      ),
+      call. = FALSE
+    )
+  }
+
+  TRUE
 }
 
 get_page_breaks <- function(content) {

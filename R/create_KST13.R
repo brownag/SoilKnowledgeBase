@@ -21,7 +21,6 @@ create_KST13 <- function(...) {
     keep_pdf <- args[["keep_pdf"]]
   }
 
-  fallback_warning_emitted <- FALSE
   attempt <- try({
     languages <- c("EN") #, "SP") # No spanish language 13th edition currently available
 
@@ -38,23 +37,18 @@ create_KST13 <- function(...) {
       # TODO: check version?
 
       # download PDF, convert to TXT and put in inst/extdata
-      if (!download_KST(
-        download_pdf = download_pdf,
-        keep_pdf = keep_pdf,
-        language = language,
-        edition = "13th",
+      if (!.kst_snapshot_available(
+        download_succeeded = download_KST(
+          download_pdf = download_pdf,
+          keep_pdf = keep_pdf,
+          language = language,
+          edition = "13th"
+        ),
+        snapshot_path = pdftxtfile,
+        download_requested = download_requested,
+        edition = "13th"
       )) {
-        message("KST PDF refresh failed; checking the cached text snapshot.")
-        if (!file.exists(pdftxtfile)) {
-          stop('No cached KST text snapshot available!')
-        }
-        if (download_requested && !fallback_warning_emitted) {
-          warning(
-            "Using cached KST 13th edition text snapshot(s); data may be out of date.",
-            call. = FALSE
-          )
-          fallback_warning_emitted <- TRUE
-        }
+        stop("No cached KST text snapshot available!")
       }
 
       # # use pdftotext to extract text+metadata from Keys PDF

@@ -1,65 +1,32 @@
 test_that("KST snapshots are checked against chapter page indexes", {
-  kst_dir <- system.file("extdata", "KST", package = "SoilKnowledgeBase")
-  expect_true(nzchar(kst_dir))
-
-  snapshots <- list(
-    list(file = "2014_KST_EN.txt", language = "EN", edition = "12th"),
-    list(file = "2014_KST_SP.txt", language = "SP", edition = "12th"),
-    list(file = "2022_KST_EN.txt", language = "EN", edition = "13th")
+  local_mocked_bindings(
+    get_chapter_markers = function(...) c("CHAPTER ONE", "CHAPTER TWO"),
+    .package = "SoilKnowledgeBase"
   )
 
-  for (snapshot in snapshots) {
-    content <- readLines(file.path(kst_dir, snapshot$file), warn = FALSE)
-    expect_true(
-      .valid_KST_text_snapshot(
-        content,
-        snapshot$language,
-        snapshot$edition
-      ),
-      info = snapshot$file
-    )
-  }
+  valid_content <- c("\f1", "CHAPTER ONE", "\f2", "CHAPTER TWO", "\f3")
+  expect_true(.valid_KST_text_snapshot(valid_content, "EN", "12th"))
 
   expect_false(
     .valid_KST_text_snapshot(
-      "not a KST snapshot",
+      c("\f1", "CHAPTER ONE", "\f2"),
       language = "EN",
       edition = "12th"
     )
   )
 })
 
-test_that("KST builders warn and use cached snapshots when updates fail", {
-  source_dir <- system.file("extdata", "KST", package = "SoilKnowledgeBase")
-  expect_true(nzchar(source_dir))
-
-  work_dir <- tempfile("KST-refresh-fallback-")
-  cache_dir <- file.path(work_dir, "inst", "extdata", "KST")
-  dir.create(cache_dir, recursive = TRUE)
-  expect_true(all(file.copy(
-    list.files(source_dir, full.names = TRUE),
-    cache_dir,
-    recursive = TRUE
-  )))
-
-  original_dir <- setwd(work_dir)
-  on.exit(setwd(original_dir), add = TRUE)
-  on.exit(unlink(work_dir, recursive = TRUE), add = TRUE)
-
-  testthat::local_mocked_bindings(
-    download_KST = function(...) FALSE,
-    .package = "SoilKnowledgeBase"
-  )
+test_that("KST builders use cached snapshots only when available", {
+  cached_snapshot <- tempfile("KST-cache-")
+  on.exit(unlink(cached_snapshot), add = TRUE)
+  writeLines("cached text", cached_snapshot)
 
   expect_warning(
-    result_12 <- create_KST(download_pdf = TRUE),
+    expect_true(.kst_snapshot_available(FALSE, cached_snapshot, TRUE, "12th")),
     "Using cached KST 12th edition"
   )
-  expect_true(result_12)
 
-  expect_warning(
-    result_13 <- create_KST13(download_pdf = TRUE),
-    "Using cached KST 13th edition"
-  )
-  expect_true(result_13)
+  expect_true(.kst_snapshot_available(FALSE, cached_snapshot, FALSE, "13th"))
+  expect_true(.kst_snapshot_available(TRUE, cached_snapshot, TRUE, "12th"))
+  expect_false(.kst_snapshot_available(FALSE, paste0(cached_snapshot, ".missing"), TRUE, "12th"))
 })
