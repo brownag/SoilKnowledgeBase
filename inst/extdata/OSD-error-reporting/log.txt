@@ -1,6 +1,6 @@
 ### Problems by RO  ###
     auburn, al    bozeman, mt      davis, ca morgantown, wv     salina, ks 
-            81            832            830            107             93 
+            81            832            829            107             93 
     temple, tx    wasilla, AK 
             55            281 
 --------------------------------------------------------
@@ -9,7 +9,7 @@
                  FALSE TRUE
   auburn, al        67   14
   bozeman, mt      494  338
-  davis, ca        457  373
+  davis, ca        456  373
   morgantown, wv    93   14
   salina, ks        49   44
   temple, tx        34   21
@@ -20,7 +20,7 @@
                  FALSE TRUE
   auburn, al        74    7
   bozeman, mt      501  331
-  davis, ca        469  361
+  davis, ca        469  360
   morgantown, wv    94   13
   salina, ks        52   41
   temple, tx        47    8
@@ -33,7 +33,7 @@
   AL     2    0
   AR     6    5
   AZ     8    4
-  CA   218  229
+  CA   217  229
   CO    67   30
   CT     4    0
   DE     2    0
@@ -92,7 +92,7 @@
   AL     2    0
   AR     8    3
   AZ     9    3
-  CA   213  234
+  CA   213  233
   CO    73   24
   CT     4    0
   DE     2    0
@@ -151,7 +151,7 @@
   AL     1    1
   AR     8    3
   AZ     5    7
-  CA   432   15
+  CA   431   15
   CO    80   17
   CT     4    0
   DE     2    0
@@ -195,7 +195,7 @@
   SD     9    0
   TN     2    5
   TX    26    6
-  UT   157   61
+  UT   158   60
   VA    18   10
   VT     5    3
   WA   233   55
@@ -210,7 +210,7 @@
   AL     2    0
   AR    11    0
   AZ    12    0
-  CA   447    0
+  CA   446    0
   CO    92    5
   CT     4    0
   DE     2    0
@@ -269,7 +269,7 @@
   AL     2    0
   AR    11    0
   AZ    12    0
-  CA   447    0
+  CA   446    0
   CO    90    7
   CT     4    0
   DE     2    0
