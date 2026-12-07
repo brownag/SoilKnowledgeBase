@@ -2,40 +2,40 @@
   "SERIES": "NOBOCO",
   "STATUS": "Established Series",
   "BYREV": "CMO/Rev. JAK",
-  "REVDATE": "10/2007",
-  "STATES": "NC,SC",
-  "OVERVIEW": "MLRA(s): 133A-Southern Coastal Plain, 153A-Atlantic Coast Flatwoods, 153B-Tidewater Area\nMLRA SOIL SURVEY REGIONAL OFFICE (MO) RESPONSIBLE: Raleigh, North Carolina\nDepth Class: Very deep\nDrainage Class (Agricultural): Moderately well drained, well drained\nInternal Free Water Occurrence: Moderately deep, common\nFlooding Frequency and Duration: None\nPonding Frequency and Duration: None\nIndex Surface Runoff: Low\nPermeability: Moderate (Saturated Hydraulic Conductivity: Moderately high)\nShrink-Swell Potential: Low\nLandscape: Lower, middle, upper coastal plain\nLandform: Marine terraces, uplands\nGeomorphic Component: Interfluve, side slopes\nHillslope Profile Position: Summits, shoulders\nParent Material: Loamy marine deposits, fluviomarine deposits\nSlope: 0 to 6 percent\nElevation (type location): 170 feet\nFrost Free Period (type location): 230 days\nMean Annual Air Temperature (type location): 64 degrees F.\nMean Annual Precipitation (type location): 45 inches",
+  "REVDATE": "12/2026",
+  "STATES": "GA,NC,SC",
+  "OVERVIEW": "MLRA(s): 133A, 153A, 137\nSoil Survey Regional Office (SSRO) Responsible: Southeast\nDepth Class: Very deep\nAgricultural Drainage Class: Moderately well drained to well drained\nIndex Surface Runoff: Low\nSaturated Hydraulic Conductivity Class: Moderately high\nShrink-Swell Potential: Low\nLandscape: Coastal Plain\nLandform: Marine terraces and uplands\nParent Material: Loamy marine and fluviomarine deposits\nSlope: 0 to 6 percent\nElevation (type location): 52 meters (170 feet)\nMean Annual Air Temperature (type location): 18 degrees C (64 degrees F)\nMean Annual Precipitation (type location): 1143 millimeters (45 inches)",
   "TAXONOMIC CLASS": {
     "section": "TAXONOMIC CLASS",
     "content": "TAXONOMIC CLASS: Fine-loamy, siliceous, subactive, thermic Oxyaquic Paleudults"
   },
   "TYPICAL PEDON": {
     "section": "TYPICAL PEDON",
-    "content": "TYPICAL PEDON: Noboco loamy sand in an area of Noboco-Goldsboro complex, 0 to 2 percent slopes--cultivated. (Colors are for moist soil unless otherwise stated)\nAp--0 to 10 inches; dark grayish brown (10YR 4/2) loamy sand; weak medium granular structure; very friable; common fine and medium roots; moderately acid; abrupt smooth boundary. (5 to 12 inches thick)\nE--10 to 13 inches; pale brown (10YR 6/3) loamy sand; single grain; loose; very friable; few fine roots; moderately acid; clear wavy boundary. (0 to 15 inches thick)\nBt1--13 to 25 inches; yellowish brown (10YR 5/4) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; very strongly acid; gradual smooth boundary.\nBt2--25 to 34 inches; yellowish brown (10YR 5/6) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common medium distinct strong brown (7.5YR 5/8) masses of iron accumulation; extremely acid; gradual smooth boundary.\nBt3--34 to 58 inches; yellowish brown (10YR 5/8) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common medium prominent gray (10YR 6/1) iron depletions and common medium distinct strong brown (7.5YR 5/8) masses of oxidized iron; extremely acid; gradual smooth boundary.\nBt4--58 to 80 inches; yellowish brown (10YR 5/8) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common coarse prominent gray (10YR 6/1) iron depletions and red (2.5YR 5/6) masses of oxidized iron; extremely acid. (Thickness of Bt horizon is more than 40 inches.)"
+    "content": "TYPICAL PEDON: Noboco loamy sand in an area of Noboco-Goldsboro complex, 0 to 2 percent slopes--cultivated. (Colors are for moist soil unless otherwise stated)\nAp--0 to 25 centimeters (0 to 10 inches); dark grayish brown (10YR 4/2) loamy sand; weak medium granular structure; very friable; common fine and medium roots; moderately acid; abrupt smooth boundary. (13 to 30 centimeters (5 to 12 inches) thick)\nE--25 to 33 centimeters (10 to 13 inches); pale brown (10YR 6/3) loamy sand; single grain; loose; very friable; few fine roots; moderately acid; clear wavy boundary. (0 to 38 (0 to 15 inches) thick)\nBt1--33 to 63 centimeters (13 to 25 inches); yellowish brown (10YR 5/4) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; very strongly acid; gradual smooth boundary.\nBt2--63 to 86 centimeters (25 to 34 inches); yellowish brown (10YR 5/6) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common medium distinct strong brown (7.5YR 5/8) masses of iron accumulation; extremely acid; gradual smooth boundary.\nBt3--86 to 147 centimeters (34 to 58 inches); yellowish brown (10YR 5/8) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common medium prominent gray (10YR 6/1) iron depletions and common medium distinct strong brown (7.5YR 5/8) masses of oxidized iron; extremely acid; gradual smooth boundary.\nBt4--147 to 203 centimeters (58 to 80 inches); yellowish brown (10YR 5/8) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common coarse prominent gray (10YR 6/1) iron depletions and red (2.5YR 5/6) masses of oxidized iron; extremely acid. (Thickness of Bt horizon is more than 102 centimeters (40 inches)"
   },
   "TYPE LOCATION": {
     "section": "TYPE LOCATION",
-    "content": "TYPE LOCATION: Lee County, South Carolina; about 1.75 miles southwest of St. Charles on the Darlington Highway from its intersection with St. Charles Road, 100 feet south of the centerline of Darlington Highway; Elliott, SC 7.5-minute topographic quadrangle; elevation 170 fee: Lat. 34 degrees 03 minutes 10 seconds N. and Long. 80 degrees 14 minutes 39 seconds W."
+    "content": "TYPE LOCATION: Lee County, South Carolina; about 1.75 miles southwest of St. Charles on the Darlington Highway from its intersection with St. Charles Road, 100 feet south of the centerline of Darlington Highway. USGS Elliott, South Carolina topographic quadrangle.\nLatitude--34.0522\nLongitude-- -80.2440\nDatum--WGS84"
   },
   "RANGE IN CHARACTERISTICS": {
     "section": "RANGE IN CHARACTERISTICS & RANGE OF INDIVIDUAL HORIZONS",
-    "content": "RANGE IN CHARACTERISTICS:\nThickness of the sandy surface and subsurface layers: 5 to 19 inches\nDepth to top of the Argillic horizon: 5 to 19 inches\nDepth to the base of the Argillic horizon: 60 to more than 80 inches\nDepth to Bedrock: Greater than 80 inches\nDepth to Seasonal High Water Table: 30 to 40 inches, December to March\nRock Fragment Content: 0 to 5 percent, by volume throughout; mostly fine ironstone nodules\nSoil Reaction: Extremely acid to strongly acid, except where limed\nPlinthite Content: 0 to 4 percent in the Bt horizon above 60 inches and 0 to 10 percent or more below 60 inches & RANGE OF INDIVIDUAL HORIZONS:\nA or Ap horizon:\nColor--hue of 10YR, value of 3 to 7, chroma of 1 to 4\nTexture--sand, loamy sand, loamy fine sand, fine sand, fine sandy loam, or sandy loam\nE horizon (where present):\nColor--hue of 10YR or 2.5Y, value of 4 to 7, and chroma of 2 to 8\nTexture--sand, loamy sand, loamy fine sand, fine sand, fine sandy loam, or sandy loam\nBt horizon (upper):\nColor--hue of 7.5YR to 2.5Y, value of 3 to 6, chroma of 3 to 8\nTexture--sandy loam, fine sandy loam, sandy clay loam, or clay loam\nRedoximorphic features--masses of oxidized iron in shades of red, yellow, or brown and iron depletions in shades of brown, yellow, olive, or gray at a depth of 30 to 40 inches\nBt horizon (lower):\nColor--hue of 7.5YR to 2.5Y, value of 3 to 6, chroma of 3 to 8, or is variegated in shades of these colors\nTexture--sandy loam, fine sandy loam, sandy clay loam, or clay loam. Some horizons have thin layers of sandy clay below a depth of 40 inches.\nRedoximorphic features--masses of oxidized iron in shades of red, yellow, or brown and iron depletions in shades of brown, yellow, olive, or gray\nBtg horizon (where present):\nColor--hue 10YR to 2.5Y, value of 4 to 7 and chroma of 1 or 2\nTexture--sandy loam, sandy clay loam, clay loam, sandy clay, or clay\nRedoximorphic features--masses of oxidized iron in shades of red, yellow, or brown and iron or clay depletions in shades of brown, yellow, olive, or gray"
+    "content": "RANGE IN CHARACTERISTICS:\nDepth to top of the Argillic horizon: 13 to 48 centimeters (5 to 19 inches)\nDepth to the base of the Argillic horizon: 152 to more than 203 centimeters (60 to more than 80 inches)\nDepth to Bedrock: Greater than 203 centimeters (80 inches)\nDepth to Seasonal High Water Table: 76 to 102 centimeters (30 to 40 inches), December to March\nRock Fragment Content: 0 to 5 percent, by volume throughout; mostly fine ironstone nodules\nSoil Reaction: Extremely acid to strongly acid, except where limed\nPlinthite Content: 0 to 4 percent in the Bt horizon above 152 centimeters (60 inches) and 0 to 10 percent or more below 152 centimeters (60 inches) & RANGE OF INDIVIDUAL HORIZONS:\nA or Ap horizon:\nColor--hue of 10YR, value of 3 to 7, chroma of 1 to 4\nTexture--sand, loamy sand, loamy fine sand, fine sand, fine sandy loam, or sandy loam\nE horizon:\nColor--hue of 10YR or 2.5Y, value of 4 to 7, and chroma of 2 to 8\nTexture--sand, loamy sand, loamy fine sand, fine sand, fine sandy loam, or sandy loam\nBt horizon (upper):\nColor--hue of 7.5YR to 2.5Y, value of 3 to 6, chroma of 3 to 8\nTexture--sandy loam, fine sandy loam, sandy clay loam, or clay loam\nRedoximorphic features--masses of oxidized iron in shades of red, yellow, or brown and iron depletions in shades of brown, yellow, olive, or gray at a depth of 76 to 102 centimeters (30 to 40 inches)\nBt horizon (lower):\nColor--hue of 7.5YR to 2.5Y, value of 3 to 6, chroma of 3 to 8, or is variegated in shades of these colors\nTexture--sandy loam, fine sandy loam, sandy clay loam, or clay loam. Some horizons have thin layers of sandy clay below a depth of 102 centimeters (40 inches)\nRedoximorphic features--masses of oxidized iron in shades of red, yellow, or brown and iron depletions in shades of brown, yellow, olive, or gray\nBtg horizon (if it occurs):\nColor--hue 10YR to 2.5Y, value of 4 to 7 and chroma of 1 or 2\nTexture--sandy loam, sandy clay loam, clay loam, sandy clay, or clay\nRedoximorphic features--masses of oxidized iron in shades of red, yellow, or brown and iron or clay depletions in shades of brown, yellow, olive, or gray"
   },
   "COMPETING SERIES": {
     "section": "COMPETING SERIES",
-    "content": "COMPETING SERIES:  None"
+    "content": "COMPETING SERIES: None"
   },
   "GEOGRAPHIC SETTING": {
     "section": "GEOGRAPHIC SETTING",
-    "content": "GEOGRAPHIC SETTING:\nLandscape: Lower, middle, upper coastal plain\nLandform: Marine terraces, uplands\nGeomorphic Component: Interfluve, side slopes\nHillslope Profile Position: Summits, shoulders\nParent Material: Loamy marine deposits, fluviomarine deposits\nSlope: 0 to 6 percent\nElevation: 25 to 450 feet\nFrost Free Period: 190 to 245 days\nMean Annual Air Temperature: 57 to 70 degrees F.\nMean Annual Precipitation: 38 to 52 inches"
+    "content": "GEOGRAPHIC SETTING:\nLandscape: Coastal plain\nLandform: Marine terraces and uplands\nParent Material: Loamy marine and fluviomarine deposits\nSlope: 0 to 6 percent\nElevation: 8 to 137 meters (25 to 450 feet)\nFrost Free Period: 190 to 245 days\nMean Annual Air Temperature: 14 to 21 degrees C (57 to 70 degrees F)\nMean Annual Precipitation: 965 to 1321 millimeters (38 to 52 inches)"
   },
   "GEOGRAPHICALLY ASSOCIATED SOILS": {
     "section": "GEOGRAPHICALLY ASSOCIATED SOILS",
-    "content": "GEOGRAPHICALLY ASSOCIATED SOILS:\nAycock soils--have a fine-silty particle size class; on similar landforms\nButters soils--have a coarse-loamy particle size class; on similar landforms\nCaroline soils--have a fine particle size class; on similar landforms\nCraven soils--have a fine particle size class; on similar landforms\nDuplin soils--have a fine particle size class; on similar landforms\nExum soils--have a fine-silty particle size class; on similar landforms\nFaceville soils--have a fine particle size class; on similar landforms\nForeston soils--have a coarse-loamy particle size class; on similar landforms\nGoldsboro soils--have poorer drainage; in depressions\nMarlboro soils--have a fine particle size class; on similar landforms\nNorfolk soils--have kaolinitic mineralogy; on similar landforms\nLakeland soils--have a sandy particle size class; on similar landforms\nLynchburg soils--have poorer drainage; in depressions\nRains soils--have poorer drainage; in depressions\nOrangeburg soils--have kaolinitic mineralogy; on similar landforms\nPantego soils--have poorer drainage; in depressions"
+    "content": "GEOGRAPHICALLY ASSOCIATED SOILS:\nAycock soils--are well drained and are fine-silty; on similar landforms\nButters soils--have a coarse-loamy particle size class; on similar landforms\nCaroline soils--are well drained and clayey; on similar landforms\nCraven soils--are well drained and clayey; on similar landforms\nDuplin soils--are moderately well drained and clayey; on similar landforms\nExum soils--are moderately well drained and are fine-silty; on similar landforms\nFaceville soils--are well drained and clayey; on similar landforms\nForeston soils--have a coarse-loamy particle size class; on similar landforms\nGoldsboro soils--are moderately well drained; in depressions\nMarlboro soils--are well drained and clayey; on similar landforms\nNorfolk soils--are well drained and have kaolinitic mineralogy; on similar landforms\nLakeland soils--are excessively drained and are sandy; on similar landforms\nLynchburg soils--are somewhat poorly drained; in depressions\nRains soils--are poorly drained; in depressions\nOrangeburg soils--are well drained, have a redder subsoil, and have kaolinitic mineralogy; on similar landforms\nPantego soils--are very poorly drained; in depressions"
   },
   "DRAINAGE AND PERMEABILITY": {
-    "section": "DRAINAGE AND PERMEABILITY",
-    "content": "DRAINAGE AND PERMEABILITY:\nDepth Class: Very deep\nDrainage Class (Agricultural): Moderately well drained, well drained\nInternal Free Water Occurrence: Moderately deep, common\nFlooding Frequency and Duration: None\nPonding Frequency and Duration: None\nIndex Surface Runoff: Low\nPermeability: Moderate\nShrink-Swell Potential: Low"
+    "section": "DRAINAGE AND SATURATED HYDRAULIC CONDUCTIVITY",
+    "content": "DRAINAGE AND SATURATED HYDRAULIC CONDUCTIVITY:\nAgricultural Drainage Class: Moderately well drained to well drained\nIndex Surface Runoff: Low\nSaturated Hydraulic Conductivity Class: Moderately high"
   },
   "USE AND VEGETATION": {
     "section": "USE AND VEGETATION",
@@ -43,11 +43,11 @@
   },
   "DISTRIBUTION AND EXTENT": {
     "section": "DISTRIBUTION AND EXTENT",
-    "content": "DISTRIBUTION AND EXTENT:\nDistribution: Coastal Plain of North Carolina and South Carolina, and possibly Alabama, Arkansas, Georgia, Louisiana, Texas, and Virginia\nExtent: Large"
+    "content": "DISTRIBUTION AND EXTENT:\nDistribution: North Carolina, South Carolina, Georgia and possibly Virginia\nExtent: Large"
   },
   "REGIONAL OFFICE": {
-    "section": "MLRA SOIL SURVEY REGIONAL OFFICE (MO) RESPONSIBLE",
-    "content": "MLRA SOIL SURVEY REGIONAL OFFICE (MO) RESPONSIBLE: Raleigh, North Carolina"
+    "section": "SOIL SURVEY REGIONAL OFFICE (SSRO) RESPONSIBLE",
+    "content": "SOIL SURVEY REGIONAL OFFICE (SSRO) RESPONSIBLE: Auburn, Alabama"
   },
   "ORIGIN": {
     "section": "SERIES ESTABLISHED",
@@ -55,17 +55,17 @@
   },
   "REMARKS": {
     "section": "REMARKS",
-    "content": "REMARKS: Noboco soils were previously mapped as the Norfolk series. In 11/2002, the series was reclassified from Typic to Oxyaquic Paleudults and the type location relocated from Orangeburg County, SC to Lee County, SC. In 10/2004, the drainage class was expanded to allow moderately well drained or well drained soils. Although Noboco soils are classified as Paleudults, soils mapped as Noboco commonly have a kandic horizon. Since use and management of the kandic and non-kandic soils is very similar, it is not considered useful to establish a Kandiudult counterpart. The Kandiudult components are to be identified in the NASIS database and correlation and classification documents as taxadjuncts and once sufficient acreage has been reached, a new series may be considered.\nDiagnostic horizons and soil characteristics recognized in this pedon:\nOchric epipedon--the zone from the surface to a depth of 13 inches (A and E horizons).\nArgillic horizon--the zone from 13 and 72 inches (Bt horizons).\nAquic conditions--periodic saturation and reduction in a zone from 30 to 40 at some time during the year (endosaturation)"
+    "content": "REMARKS: Noboco soils were previously mapped as the Norfolk series. In 11/2002, the series was reclassified from Typic to Oxyaquic Paleudults and the type location relocated from Orangeburg County, SC to Lee County, SC. In 10/2004, the drainage class was expanded to allow moderately well drained or well drained soils. Although Noboco soils are classified as Paleudults, soils mapped as Noboco commonly have a kandic horizon. Since use and management of the kandic and non-kandic soils is very similar, it is not considered useful to establish a Kandiudult counterpart. The Kandiudult components are to be identified in the NASIS database and correlation and classification documents as taxadjuncts and once sufficient acreage has been reached, a new series may be considered.  The 12/2026 revision updated the format.  No data was changed.\nDiagnostic horizons and soil characteristics recognized in this pedon:\nOchric epipedon--the zone from 0 to 33 centimeters (0 to 13 inches) (A and E horizons)\nArgillic horizon--the zone from 33 to 203 centimeters (13 to 80 inches) (Bt horizons)\nAquic conditions--periodic saturation and reduction in a zone from 76 to 102 centimeters (30 to 40 inches) at some time during the year (endosaturation)"
   },
   "ADDITIONAL DATA": {
     "section": "ADDITIONAL DATA & TABULAR SERIES DATA",
-    "content": "ADDITIONAL DATA:\nLaboratory Data: This pedon sampled as S97SC-061-31. Analysis completed by Clemson University.\nTABULAR SERIES DATA:\nSOI-5   Soil Name   Slope   Airtemp  FrFr/Seas  Precip  Elevation\nSC0125  NOBOCO      0-6     57-70    190-245    35-55    25-450\nSOI-5   FloodL FloodH  Watertable  Kind      Months    Bedrock Hardness\nSC0125  NONE           2.5-3.5     APPARENT  DEC-MAR   >80      -\nSOI-5   Depth  Texture                3-Inch  No-10  Clay%   -CEC-\nSC0125   0-13  LS LFS                  0-  0  92-100  2- 8   4- 10\nSC0125   0-13  SL FSL                  0-  0  95-100  5-18   5- 12\nSC0125  13-47  SL SCL CL               0-  0  95-100 18-35   4-  7\nSC0125  47-72  SCL CL SC               0-  0  98-100 20-43   5-  8\nSOI-5   Depth    -pH-     O.M.    Salin  Permeab   Shnk-Swll\nSC0125   0-13  3.6- 5.5  0.5-2.0  0-0    6.0-20    LOW\nSC0125   0-13  3.6- 5.5  0.5-2.0  0-0    2.0-6.0   LOW\nSC0125  13-47  3.6- 5.5  0.0-0.5  0-0    0.6-2.0   LOW\nSC0125  47-72  3.6- 5.5  0.0-0.5  0-0    0.6-2.0   LOW & TABULAR SERIES DATA:\nSOI-5   Soil Name   Slope   Airtemp  FrFr/Seas  Precip  Elevation\nSC0125  NOBOCO      0-6     57-70    190-245    35-55    25-450\nSOI-5   FloodL FloodH  Watertable  Kind      Months    Bedrock Hardness\nSC0125  NONE           2.5-3.5     APPARENT  DEC-MAR   >80      -\nSOI-5   Depth  Texture                3-Inch  No-10  Clay%   -CEC-\nSC0125   0-13  LS LFS                  0-  0  92-100  2- 8   4- 10\nSC0125   0-13  SL FSL                  0-  0  95-100  5-18   5- 12\nSC0125  13-47  SL SCL CL               0-  0  95-100 18-35   4-  7\nSC0125  47-72  SCL CL SC               0-  0  98-100 20-43   5-  8\nSOI-5   Depth    -pH-     O.M.    Salin  Permeab   Shnk-Swll\nSC0125   0-13  3.6- 5.5  0.5-2.0  0-0    6.0-20    LOW\nSC0125   0-13  3.6- 5.5  0.5-2.0  0-0    2.0-6.0   LOW\nSC0125  13-47  3.6- 5.5  0.0-0.5  0-0    0.6-2.0   LOW\nSC0125  47-72  3.6- 5.5  0.0-0.5  0-0    0.6-2.0   LOW"
+    "content": "ADDITIONAL DATA:\nLaboratory Data: This pedon sampled as S97SC-061-31. Analysis completed by Clemson University.\nTABULAR SERIES DATA:\nSOI-5   Soil Name   Slope   Airtemp  FrFr/Seas   Precip  Elevation\nSC0125  NOBOCO       0-6     57-70    190-245    38-52    25-450\nSOI-5   FloodL FloodH  Watertable  Kind      Months    Bedrock Hardness\nSC0125  NONE           2.5-3.5     APPARENT  DEC-MAR   >80      -\nSOI-5   Depth  Texture            3-Inch   No-10    Clay%   -CEC-\nSC0125   0-13  LS LFS             0-0      92-100   2-8      4-10\nSC0125   0-13  SL FSL             0-0      95-100   5-18     5-12\nSC0125  13-47  SL SCL CL          0-0      95-100  18-35     4-7\nSC0125  47-72  SCL CL SC          0-0      98-100  20-43     5-8\nSOI-5   Depth    -pH-     O.M.    Salin   Permeab   Shnk-Swll\nSC0125   0-13  3.6- 5.5  0.5-2.0   0-0    6.0-20    LOW\nSC0125   0-13  3.6- 5.5  0.5-2.0   0-0    2.0-6.0   LOW\nSC0125  13-47  3.6- 5.5  0.0-0.5   0-0    0.6-2.0   LOW\nSC0125  47-72  3.6- 5.5  0.0-0.5   0-0    0.6-2.0   LOW\n________________________________________ & TABULAR SERIES DATA:\nSOI-5   Soil Name   Slope   Airtemp  FrFr/Seas   Precip  Elevation\nSC0125  NOBOCO       0-6     57-70    190-245    38-52    25-450\nSOI-5   FloodL FloodH  Watertable  Kind      Months    Bedrock Hardness\nSC0125  NONE           2.5-3.5     APPARENT  DEC-MAR   >80      -\nSOI-5   Depth  Texture            3-Inch   No-10    Clay%   -CEC-\nSC0125   0-13  LS LFS             0-0      92-100   2-8      4-10\nSC0125   0-13  SL FSL             0-0      95-100   5-18     5-12\nSC0125  13-47  SL SCL CL          0-0      95-100  18-35     4-7\nSC0125  47-72  SCL CL SC          0-0      98-100  20-43     5-8\nSOI-5   Depth    -pH-     O.M.    Salin   Permeab   Shnk-Swll\nSC0125   0-13  3.6- 5.5  0.5-2.0   0-0    6.0-20    LOW\nSC0125   0-13  3.6- 5.5  0.5-2.0   0-0    2.0-6.0   LOW\nSC0125  13-47  3.6- 5.5  0.0-0.5   0-0    0.6-2.0   LOW\nSC0125  47-72  3.6- 5.5  0.0-0.5   0-0    0.6-2.0   LOW\n________________________________________"
   },
   "SITE": [
     [
       {
-        "drainage": "moderately well",
-        "drainage_overview": "moderately well"
+        "drainage": "well, moderately well",
+        "drainage_overview": "well, moderately well"
       }
     ]
   ],
@@ -92,7 +92,7 @@
         "eff_class": "NA",
         "distinctness": "abrupt",
         "topography": "smooth",
-        "narrative": "Ap--0 to 10 inches; dark grayish brown (10YR 4/2) loamy sand; weak medium granular structure; very friable; common fine and medium roots; moderately acid; abrupt smooth boundary. (5 to 12 inches thick)"
+        "narrative": "Ap--0 to 25 centimeters (0 to 10 inches); dark grayish brown (10YR 4/2) loamy sand; weak medium granular structure; very friable; common fine and medium roots; moderately acid; abrupt smooth boundary. (13 to 30 centimeters (5 to 12 inches) thick)"
       },
       {
         "name": "E",
@@ -115,12 +115,12 @@
         "eff_class": "NA",
         "distinctness": "clear",
         "topography": "wavy",
-        "narrative": "E--10 to 13 inches; pale brown (10YR 6/3) loamy sand; single grain; loose; very friable; few fine roots; moderately acid; clear wavy boundary. (0 to 15 inches thick)"
+        "narrative": "E--25 to 33 centimeters (10 to 13 inches); pale brown (10YR 6/3) loamy sand; single grain; loose; very friable; few fine roots; moderately acid; clear wavy boundary. (0 to 38 (0 to 15 inches) thick)"
       },
       {
         "name": "Bt1",
         "top": 33,
-        "bottom": 64,
+        "bottom": 63,
         "dry_hue": "NA",
         "dry_value": "NA",
         "dry_chroma": "NA",
@@ -138,11 +138,11 @@
         "eff_class": "NA",
         "distinctness": "gradual",
         "topography": "smooth",
-        "narrative": "Bt1--13 to 25 inches; yellowish brown (10YR 5/4) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; very strongly acid; gradual smooth boundary."
+        "narrative": "Bt1--33 to 63 centimeters (13 to 25 inches); yellowish brown (10YR 5/4) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; very strongly acid; gradual smooth boundary."
       },
       {
         "name": "Bt2",
-        "top": 64,
+        "top": 63,
         "bottom": 86,
         "dry_hue": "NA",
         "dry_value": "NA",
@@ -161,7 +161,7 @@
         "eff_class": "NA",
         "distinctness": "gradual",
         "topography": "smooth",
-        "narrative": "Bt2--25 to 34 inches; yellowish brown (10YR 5/6) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common medium distinct strong brown (7.5YR 5/8) masses of iron accumulation; extremely acid; gradual smooth boundary."
+        "narrative": "Bt2--63 to 86 centimeters (25 to 34 inches); yellowish brown (10YR 5/6) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common medium distinct strong brown (7.5YR 5/8) masses of iron accumulation; extremely acid; gradual smooth boundary."
       },
       {
         "name": "Bt3",
@@ -184,7 +184,7 @@
         "eff_class": "NA",
         "distinctness": "gradual",
         "topography": "smooth",
-        "narrative": "Bt3--34 to 58 inches; yellowish brown (10YR 5/8) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common medium prominent gray (10YR 6/1) iron depletions and common medium distinct strong brown (7.5YR 5/8) masses of oxidized iron; extremely acid; gradual smooth boundary."
+        "narrative": "Bt3--86 to 147 centimeters (34 to 58 inches); yellowish brown (10YR 5/8) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common medium prominent gray (10YR 6/1) iron depletions and common medium distinct strong brown (7.5YR 5/8) masses of oxidized iron; extremely acid; gradual smooth boundary."
       },
       {
         "name": "Bt4",
@@ -207,7 +207,7 @@
         "eff_class": "NA",
         "distinctness": "NA",
         "topography": "NA",
-        "narrative": "Bt4--58 to 80 inches; yellowish brown (10YR 5/8) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common coarse prominent gray (10YR 6/1) iron depletions and red (2.5YR 5/6) masses of oxidized iron; extremely acid. (Thickness of Bt horizon is more than 40 inches.)"
+        "narrative": "Bt4--147 to 203 centimeters (58 to 80 inches); yellowish brown (10YR 5/8) sandy clay loam; moderate medium subangular blocky structure; friable; common distinct clay films on faces of peds; common coarse prominent gray (10YR 6/1) iron depletions and red (2.5YR 5/6) masses of oxidized iron; extremely acid. (Thickness of Bt horizon is more than 102 centimeters (40 inches)"
       }
     ]
   ]

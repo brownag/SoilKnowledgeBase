@@ -2,7 +2,7 @@
   "SERIES": "ORANGEBURG",
   "STATUS": "Established Series",
   "BYREV": "Rev. LWF:SWA,JB,GRB:REV.DTA",
-  "REVDATE": "11/2026",
+  "REVDATE": "12/2026",
   "STATES": "AL,FL,GA,NC,SC,VA",
   "OVERVIEW": "MLRA(s): 133A\nSoil Survey Regional Office (SSRO) Responsible: Southeast\nDepth Class: Very deep\nAgricultural Drainage Class: Well drained\nIndex Surface Runoff: Medium\nSaturated Hydraulic Conductivity Class: Moderately high\nShrink-Swell Potential: Low\nLandscape: Coastal Plain\nLandform: Uplands\nParent Material: Loamy and clayey marine sediments\nSlope: 0 to 25 percent\nMean Annual Air Temperature: 18 degrees C (65 degrees F)\nMean Annual Precipitation: 1321 millimeters (52 inches)",
   "TAXONOMIC CLASS": {
@@ -27,7 +27,7 @@
   },
   "GEOGRAPHIC SETTING": {
     "section": "GEOGRAPHIC SETTING",
-    "content": "GEOGRAPHIC SETTING:\nLandscape: Coastal Plain\nLandform: Uplands\nParent Material: Loamy and clayey marine sediments\nElevation: 52 to 152 meters (170 to 500 feet) above mean sea level\nFrost Free Period: 215 to 270 days\nMean Annual Air Temperature: 17 to 20 degrees C (63 to 68 degrees F)\nMean Annual Precipitation: 1067 to 1346 millimeters (42 to 53 inches)\nOrangeburg soils are on nearly level to strongly sloping uplands of the Coastal Plain. Slopes range from 0 to 25 percent. Near the type location, the mean annual temperature ranges from 63 to 68 degrees F., and the mean annual precipitation ranges from 42 to 53 inches. The climate is humid subtropical. The number of frost-free days ranges from 215 to 270. Elevation ranges from 170 to 500 feet above sea level."
+    "content": "GEOGRAPHIC SETTING:\nLandscape: Coastal Plain\nLandform: Uplands\nParent Material: Loamy and clayey marine sediments\nElevation: 52 to 152 meters (170 to 500 feet) above mean sea level\nFrost Free Period: 215 to 270 days\nMean Annual Air Temperature: 17 to 20 degrees C (63 to 68 degrees F)\nMean Annual Precipitation: 1067 to 1346 millimeters (42 to 53 inches)"
   },
   "GEOGRAPHICALLY ASSOCIATED SOILS": {
     "section": "GEOGRAPHICALLY ASSOCIATED SOILS",
@@ -55,7 +55,7 @@
   },
   "REMARKS": {
     "section": "REMARKS",
-    "content": "REMARKS:\nThe November 2026 revision changed formatting.  No data was changed.\nDiagnostic horizons and features recognized in this pedon are:\nOchric epipedon--the zone from 0 to 18 centimeters (0 to 7 inches) (Ap horizon).\nArgillic horizon--the zone from 18 to 183 centimeters (7 to 72 inches) (BA, Bt1, and Bt2 horizons).\nKandic horizon--the zone from 18 to 183 centimeters (7 to 72 inches) with low activity clay in most of the upper 102 centimeters (40 inches) (BA, Bt1 and Bt2 horizons)."
+    "content": "REMARKS:\nThe December 2026 revision changed formatting.  No data was changed.\nDiagnostic horizons and features recognized in this pedon are:\nOchric epipedon--the zone from 0 to 18 centimeters (0 to 7 inches) (Ap horizon).\nArgillic horizon--the zone from 18 to 183 centimeters (7 to 72 inches) (BA, Bt1, and Bt2 horizons).\nKandic horizon--the zone from 18 to 183 centimeters (7 to 72 inches) with low activity clay in most of the upper 102 centimeters (40 inches) (BA, Bt1 and Bt2 horizons)."
   },
   "ADDITIONAL DATA": {
     "section": "ADDITIONAL DATA",

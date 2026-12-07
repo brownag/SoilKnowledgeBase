@@ -2,7 +2,7 @@
   "SERIES": "FRINK",
   "STATUS": "Tentative Series",
   "BYREV": "RLR-EED-ARP-TMH",
-  "REVDATE": "11/2026",
+  "REVDATE": "12/2026",
   "STATES": "CA",
   "OVERVIEW": "Depth class: Very deep\nDrainage class: Poorly drained\nSoil Restrictions: shallow to a petrogypsic horizon\nParent material: Lacustrine deposits or alluvium derived from mixed rock sources\nGeomorphic location: Playas and basin floors of former lakebeds\nSlope range: 0 to 2 percent\nMean annual air temperature: 23 degrees C\nMean annual precipitation: 77 millimeters",
   "TAXONOMIC CLASS": {
@@ -11,7 +11,7 @@
   },
   "TYPICAL PEDON": {
     "section": "TYPICAL PEDON",
-    "content": "TYPICAL PEDON: Frink extremely shelly sand on a nearly level playa in an area with extensive surface heaving of petrogypsic material at an elevation of -73 meters. (Colors are for moist soil unless otherwise noted.)\nCn--0 to 14 centimeters; light yellowish brown (2.5Y 6/3), light gray (2.5Y 7/2) dry; extremely shelly sand; loose, nonsticky, nonplastic; common fine roots; 60 percent weakly coherent subangular shell fragments; violently effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.2); abrupt smooth boundary. (5 to 30 centimeters thick)\nBnym--14 to 21 centimeters; olive (5Y 5/3), light olive gray (5Y 6/2), dry; strongly coherent material, cemented by gypsum; rigid; common fine roots; 10 percent medium prominent white (10YR 8/1) carbonate masses along strata; 10 percent subangular shell fragments; moderately alkaline (pH 8.2); abrupt smooth boundary. (2 to 15 centimeters thick)\nCng1--21 to 44 centimeters; 80 percent gray (2.5Y 5/1) and 20 percent black (2.5Y 2.5/1), 80 percent gray (2.5Y 6/1) and 20 percent very dark gray (2.5Y 3/1), dry; sand; loose, nonsticky, nonplastic; common fine roots; 10 percent coarse distinct noncoherent dark yellowish brown (10YR 4/4) masses of oxidized iron; 2 percent subangular shell fragments; strongly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.1); abrupt wavy boundary.\nCng2--44 to 65 centimeters; 80 percent dark gray (2.5Y 4/1) and 20 percent gray (2.5Y 5/1); loamy fine sand; very friable, nonsticky, nonplastic, nonfluid; common fine roots; 10 percent medium prominent dark yellowish brown (10YR 3/4) masses of oxidized iron; strongly effervescent (1 normal hydrochloric acid); slightly alkaline (pH 7.8); abrupt wavy boundary. (Combined thickness of Cng horizons is 0 to 190 centimeters)\nCnseg--65 to 116 centimeters; dark gray (2.5Y 4/1); stratified coarse sand and loamy sand; loose, nonsticky, nonplastic; 5 percent subangular shell fragments; color change with 3 percent hydrogen peroxide; strongly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.2); abrupt wavy boundary. (5 to 190 centimeters thick)\nC'ng--116 to 160 centimeters; gray (2.5Y 5/1), moist; stratified loamy sand and sandy loam; friable, nonsticky, nonplastic; 2 percent diorite fragments and 5 percent subangular shell fragments; slightly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 7.9)"
+    "content": "TYPICAL PEDON: Frink extremely shelly sand on a nearly level playa in an area with extensive surface heaving of petrogypsic material at an elevation of -73 meters. (Colors are for moist soil unless otherwise noted.)\nCn--0 to 14 centimeters; light yellowish brown (2.5Y 6/3), light gray (2.5Y 7/2) dry; extremely shelly sand; single grain; nonsticky, nonplastic; common fine roots; 60 percent weakly coherent subangular shell fragments; violently effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.2); abrupt smooth boundary. (5 to 30 centimeters thick)\nBnym--14 to 21 centimeters; olive (5Y 5/3), light olive gray (5Y 6/2), dry; strongly coherent material, cemented by gypsum; massive; common fine roots; 10 percent medium prominent white (10YR 8/1) carbonate masses along strata; 10 percent subangular shell fragments; moderately alkaline (pH 8.2); abrupt smooth boundary. (2 to 15 centimeters thick)\nCng1--21 to 44 centimeters; 80 percent gray (2.5Y 5/1) and 20 percent black (2.5Y 2.5/1), 80 percent gray (2.5Y 6/1) and 20 percent very dark gray (2.5Y 3/1), dry; sand; single grain; nonsticky, nonplastic; common fine roots; 10 percent coarse distinct noncoherent dark yellowish brown (10YR 4/4) masses of oxidized iron; 2 percent subangular shell fragments; strongly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.1); abrupt wavy boundary.\nCng2--44 to 65 centimeters; 80 percent dark gray (2.5Y 4/1) and 20 percent gray (2.5Y 5/1); loamy fine sand; massive; very friable, nonsticky, nonplastic, nonfluid; common fine roots; 10 percent medium prominent dark yellowish brown (10YR 3/4) masses of oxidized iron; strongly effervescent (1 normal hydrochloric acid); slightly alkaline (pH 7.8); abrupt wavy boundary. (Combined thickness of Cng horizons is 0 to 190 centimeters)\nCnseg--65 to 116 centimeters; dark gray (2.5Y 4/1); stratified coarse sand and loamy sand; loose, nonsticky, nonplastic; 5 percent subangular shell fragments; color change with 3 percent hydrogen peroxide; strongly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.2); abrupt wavy boundary. (5 to 190 centimeters thick)\nC'ng--116 to 160 centimeters; gray (2.5Y 5/1), moist; stratified loamy sand and sandy loam; massive; friable, nonsticky, nonplastic; 2 percent diorite fragments and 5 percent subangular shell fragments; slightly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 7.9)"
   },
   "TYPE LOCATION": {
     "section": "TYPE LOCATION",
@@ -82,9 +82,9 @@
         "moist_value": 6,
         "moist_chroma": 3,
         "texture_class": "sand",
-        "structure": "NA",
-        "dry_rupture": "loose",
-        "moist_rupture": "loose",
+        "structure": "single grain",
+        "dry_rupture": "NA",
+        "moist_rupture": "NA",
         "coherence": "weakly coherent",
         "cf_class": "NA",
         "pH": 8.2,
@@ -92,7 +92,7 @@
         "eff_class": "violently effervescent",
         "distinctness": "abrupt",
         "topography": "smooth",
-        "narrative": "Cn--0 to 14 centimeters; light yellowish brown (2.5Y 6/3), light gray (2.5Y 7/2) dry; extremely shelly sand; loose, nonsticky, nonplastic; common fine roots; 60 percent weakly coherent subangular shell fragments; violently effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.2); abrupt smooth boundary. (5 to 30 centimeters thick)"
+        "narrative": "Cn--0 to 14 centimeters; light yellowish brown (2.5Y 6/3), light gray (2.5Y 7/2) dry; extremely shelly sand; single grain; nonsticky, nonplastic; common fine roots; 60 percent weakly coherent subangular shell fragments; violently effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.2); abrupt smooth boundary. (5 to 30 centimeters thick)"
       },
       {
         "name": "Bnym",
@@ -105,9 +105,9 @@
         "moist_value": 5,
         "moist_chroma": 3,
         "texture_class": "NA",
-        "structure": "NA",
-        "dry_rupture": "rigid",
-        "moist_rupture": "rigid",
+        "structure": "massive",
+        "dry_rupture": "NA",
+        "moist_rupture": "NA",
         "coherence": "strongly coherent",
         "cf_class": "NA",
         "pH": 8.2,
@@ -115,7 +115,7 @@
         "eff_class": "NA",
         "distinctness": "abrupt",
         "topography": "smooth",
-        "narrative": "Bnym--14 to 21 centimeters; olive (5Y 5/3), light olive gray (5Y 6/2), dry; strongly coherent material, cemented by gypsum; rigid; common fine roots; 10 percent medium prominent white (10YR 8/1) carbonate masses along strata; 10 percent subangular shell fragments; moderately alkaline (pH 8.2); abrupt smooth boundary. (2 to 15 centimeters thick)"
+        "narrative": "Bnym--14 to 21 centimeters; olive (5Y 5/3), light olive gray (5Y 6/2), dry; strongly coherent material, cemented by gypsum; massive; common fine roots; 10 percent medium prominent white (10YR 8/1) carbonate masses along strata; 10 percent subangular shell fragments; moderately alkaline (pH 8.2); abrupt smooth boundary. (2 to 15 centimeters thick)"
       },
       {
         "name": "Cng1",
@@ -128,9 +128,9 @@
         "moist_value": 5,
         "moist_chroma": 1,
         "texture_class": "sand",
-        "structure": "NA",
-        "dry_rupture": "loose",
-        "moist_rupture": "loose",
+        "structure": "single grain",
+        "dry_rupture": "NA",
+        "moist_rupture": "NA",
         "coherence": "NA",
         "cf_class": "NA",
         "pH": 8.1,
@@ -138,7 +138,7 @@
         "eff_class": "strongly effervescent",
         "distinctness": "abrupt",
         "topography": "wavy",
-        "narrative": "Cng1--21 to 44 centimeters; 80 percent gray (2.5Y 5/1) and 20 percent black (2.5Y 2.5/1), 80 percent gray (2.5Y 6/1) and 20 percent very dark gray (2.5Y 3/1), dry; sand; loose, nonsticky, nonplastic; common fine roots; 10 percent coarse distinct noncoherent dark yellowish brown (10YR 4/4) masses of oxidized iron; 2 percent subangular shell fragments; strongly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.1); abrupt wavy boundary."
+        "narrative": "Cng1--21 to 44 centimeters; 80 percent gray (2.5Y 5/1) and 20 percent black (2.5Y 2.5/1), 80 percent gray (2.5Y 6/1) and 20 percent very dark gray (2.5Y 3/1), dry; sand; single grain; nonsticky, nonplastic; common fine roots; 10 percent coarse distinct noncoherent dark yellowish brown (10YR 4/4) masses of oxidized iron; 2 percent subangular shell fragments; strongly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 8.1); abrupt wavy boundary."
       },
       {
         "name": "Cng2",
@@ -151,7 +151,7 @@
         "moist_value": 4,
         "moist_chroma": 1,
         "texture_class": "loamy fine sand",
-        "structure": "NA",
+        "structure": "massive",
         "dry_rupture": "NA",
         "moist_rupture": "very friable",
         "coherence": "NA",
@@ -161,7 +161,7 @@
         "eff_class": "strongly effervescent",
         "distinctness": "abrupt",
         "topography": "wavy",
-        "narrative": "Cng2--44 to 65 centimeters; 80 percent dark gray (2.5Y 4/1) and 20 percent gray (2.5Y 5/1); loamy fine sand; very friable, nonsticky, nonplastic, nonfluid; common fine roots; 10 percent medium prominent dark yellowish brown (10YR 3/4) masses of oxidized iron; strongly effervescent (1 normal hydrochloric acid); slightly alkaline (pH 7.8); abrupt wavy boundary. (Combined thickness of Cng horizons is 0 to 190 centimeters)"
+        "narrative": "Cng2--44 to 65 centimeters; 80 percent dark gray (2.5Y 4/1) and 20 percent gray (2.5Y 5/1); loamy fine sand; massive; very friable, nonsticky, nonplastic, nonfluid; common fine roots; 10 percent medium prominent dark yellowish brown (10YR 3/4) masses of oxidized iron; strongly effervescent (1 normal hydrochloric acid); slightly alkaline (pH 7.8); abrupt wavy boundary. (Combined thickness of Cng horizons is 0 to 190 centimeters)"
       },
       {
         "name": "Cnseg",
@@ -197,7 +197,7 @@
         "moist_value": 5,
         "moist_chroma": 1,
         "texture_class": "loamy sand",
-        "structure": "NA",
+        "structure": "massive",
         "dry_rupture": "NA",
         "moist_rupture": "friable",
         "coherence": "NA",
@@ -207,7 +207,7 @@
         "eff_class": "slightly effervescent",
         "distinctness": "NA",
         "topography": "NA",
-        "narrative": "C'ng--116 to 160 centimeters; gray (2.5Y 5/1), moist; stratified loamy sand and sandy loam; friable, nonsticky, nonplastic; 2 percent diorite fragments and 5 percent subangular shell fragments; slightly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 7.9)"
+        "narrative": "C'ng--116 to 160 centimeters; gray (2.5Y 5/1), moist; stratified loamy sand and sandy loam; massive; friable, nonsticky, nonplastic; 2 percent diorite fragments and 5 percent subangular shell fragments; slightly effervescent (1 normal hydrochloric acid); moderately alkaline (pH 7.9)"
       }
     ]
   ]
