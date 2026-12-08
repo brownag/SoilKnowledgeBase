@@ -471,3 +471,13 @@ test_that("OSD with no parseable horizons yields zero rows", {
   expect_equal(nrow(z), 0)
   expect_equal(as.character(jsonlite::toJSON(I(list(z)))), "[[]]")
 })
+
+test_that("a malformed horizon match skips that chunk, not the whole series", {
+  # TENEX: the no-bottom rule finds more than two depths in 'l"-O--'
+  lines <- c("TYPICAL PEDON: Tenex cobbly loam - forest",
+             "02      l\"-O--Black, highly decomposed organic layer from the forest vegetation; slightly cemented when dry.",
+             "A--0 to 10 cm; dark brown (10YR 3/3) loam; weak fine granular structure.")
+  z <- SoilKnowledgeBase:::.extractHzData(lines, logfile = tempfile())
+  expect_equal(z$name, "A")
+  expect_equal(c(z$top, z$bottom), c(0, 10))
+})

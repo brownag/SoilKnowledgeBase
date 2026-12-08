@@ -424,6 +424,13 @@
       h_alp <- h[l_alp & h != "to" & h != "-"][2:3]
       h <- c(h_alp[1], h_num, h_alp[2])
 
+      # a match with more than two depths (e.g. "l-1/2 inches to 0") is not a horizon;
+      # skip this chunk rather than let a 5-element row break rbind() for the whole series
+      if (length(h) != 4) {
+        logmsg(logfile, "CHECK MALFORMED TYPICAL PEDON HORIZON: %s [%s]", filename, substr(this.chunk, 1, 60))
+        h <- NA
+      }
+
     } else {
       h[2] <- gsub("0", "O", h[2], fixed=TRUE)
       h[c(3,5)] <- gsub("l", "1", h[c(3,5)], fixed=TRUE)
