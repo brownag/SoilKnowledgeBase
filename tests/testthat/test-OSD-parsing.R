@@ -391,5 +391,83 @@ A''b--73 to 80 inches; dark grayish brown (10YR 4/2) fine sand; single grained; 
 
 })
 
+test_that("title-case section headings end the TYPICAL PEDON section", {
+  # trimmed from ROSEGULCH and CIANCIO (2026 OSD style)
+  osd <- tempfile(fileext = ".txt")
+  writeLines(c(
+    "LOCATION ROSEGULCH              CO",
+    "Established Series", "PRR-KLS-EED", "03/2026",
+    "ROSEGULCH SERIES",
+    "Depth class: Very deep",
+    "Taxonomic Class:",
+    "Fine, smectitic, mesic Torrertic Haplustepts",
+    "Typical Pedon: Rosegulch clay loam. (Colors are for dry soil unless otherwise noted.)",
+    "^A--0 to 12 centimeters; brown (10YR 4/3) clay loam; clear smooth boundary.",
+    "^Bw--12 to 29 centimeters; light yellowish brown (2.5Y 6/4) clay loam; clear wavy boundary.",
+    "2Ck--29 to 200 centimeters; dark yellowish brown (10YR 4/4) silty clay; massive.",
+    "Type Location:",
+    "Denver County, Colorado",
+    "Range in Characteristics:",
+    "Particle-size control section (weighted average):",
+    "Clay content--40 to 50 percent",
+    "^A horizon:",
+    "Value--4 to 6 dry; 1 or 3 moist",
+    "Chroma--3 to 5 dry; 2 to 4 moist",
+    "Thickness--5 to 30 centimeters",
+    "Competing Series:",
+    "These are the Denby and Pierre series.",
+    "Series Established:",
+    "Denver County, CO 2025",
+    "National Cooperative Soil Survey",
+    "U.S.A."
+  ), osd)
 
+  x <- SoilKnowledgeBase::validateOSD(tempfile(), osd)
+  z <- SoilKnowledgeBase:::.doParseOSD(x, tempfile(), osd)$`hz-data`
 
+  expect_equal(z$name, c("A", "Bw", "2Ck"))
+  expect_match(x$`TAXONOMIC CLASS`$content, "Torrertic Haplustepts")
+  expect_match(x$`TYPE LOCATION`$content, "Denver County")
+  expect_match(x$`RANGE IN CHARACTERISTICS`$content, "Clay content--40 to 50 percent")
+})
+
+test_that("caret horizon marker is stripped from the name but kept in the narrative", {
+  # CIANCIO
+  lines <- c("Typical Pedon:",
+             "^A--0 to 12 cm; very dark grayish brown (10YR 3/2) loam; clear smooth boundary.",
+             "^2Bwb--42 to 80 cm; brown (10YR 5/3) sandy loam; gradual wavy boundary.")
+  z <- SoilKnowledgeBase:::.extractHzData(lines, logfile = tempfile())
+  expect_equal(z$name, c("A", "2Bwb"))
+  expect_match(z$narrative[2], "^\\^2Bwb--")
+})
+
+test_that("wrapped narrative text is not matched as a horizon without a bottom depth", {
+  # DOMINGUEZ: the Bw2 line wraps, and "wax- like" looked like a horizon
+  lines <- c("TYPICAL PEDON:  Dominguez clay loam - grassland.",
+             "Bw1--5 to 9 inches; reddish brown (5YR 5/3) heavy clay loam; clear smooth boundary.",
+             "Bw2--9 to 25 inches; reddish brown (5YR 5/3) clay, reddish brown",
+             "(5YR 4/3) moist; few wax- like patches on vertical faces of peds; gradual wavy boundary.",
+             "Bk1--25 to 35 inches; reddish brown (5YR 5/3) clay; gradual wavy boundary.")
+  z <- SoilKnowledgeBase:::.extractHzData(lines, logfile = tempfile())
+  expect_equal(z$name, c("Bw1", "Bw2", "Bk1"))
+  expect_match(z$narrative[2], "few wax- like patches", fixed = TRUE)
+})
+
+test_that("each TYPICAL PEDON horizon chunk is emitted once", {
+  # GARZA's OSD repeats A12 (an upstream copy/paste error);
+  # the parser emits each source chunk exactly once, no more
+  lines <- c("TYPICAL PEDON:  Garza loam - grassland.",
+             "A11--0 to 8 inches; dark grayish brown (10YR 4/2) loam; clear smooth boundary.",
+             "A12--8 to 24 inches; grayish brown (10YR 5/2) loam; clear wavy boundary.",
+             "C--24 to 60 inches; grayish brown (10YR 5/2) loam; massive.",
+             "A12--8 to 24 inches; grayish brown (10YR 5/2) loam; clear wavy boundary.")
+  z <- SoilKnowledgeBase:::.extractHzData(lines, logfile = tempfile())
+  expect_equal(z$name, c("A11", "A12", "C", "A12"))
+})
+
+test_that("OSD with no parseable horizons yields zero rows", {
+  z <- SoilKnowledgeBase:::.doParseOSD(list(`TYPICAL PEDON` = list(content = NA)),
+                                       tempfile(), "none.txt")$`hz-data`
+  expect_equal(nrow(z), 0)
+  expect_equal(as.character(jsonlite::toJSON(I(list(z)))), "[[]]")
+})

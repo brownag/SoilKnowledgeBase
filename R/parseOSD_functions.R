@@ -27,8 +27,10 @@
   tp <- strsplit(as.character(x$`TYPICAL PEDON`$content), "\n")
   if (length(tp) > 0)
     l[['hz-data']] <- .extractHzData(tp[[1]], logfile, filename)
-  else
-    l[['hz-data']] <- data.frame(name = NA)
+
+  # no parsed horizons: emit zero rows rather than one empty row
+  if (is.null(l[['hz-data']]))
+    l[['hz-data']] <- data.frame()
 
   return(l)
 }
@@ -319,7 +321,10 @@
   hz.rule <- "([\\^\\'\\\"`\\/a-zA-Z0-9]+(?: and [\\^\\'\\\"`\\/a-zA-Z0-9]+)?)\\s*[-=\u2014]+\\s*([Ol0-9.]+)\\s*?([toTO0\\-]+)?\\s+?([Ol0-9.]+)\\s*?(inche?s?|in|cm|centimeters?)"
 
   # detect horizons with no bottom depth
-  hz.rule.no.bottom <- "([\\^\\'\\\"`\\/a-zA-Z0-9]+(?: and [\\^\\'\\\"`\\/a-zA-Z0-9]+)?)\\s*[-=\u2014]+?\\s*([Ol0-9./ ]+)\\s*(inche?s?|in|cm|centimeters?)?\\s*([toTO0\\-]+)?\\s*([Ol0-9./ ]+)?\\s*(inche?s?|in|cm|centimeters?)?"
+  # the top depth must start with a numeral token (digits, ".4", or the OCR forms "l" and "O"
+  # as in "Oa--l inch to 0" and "Oe--l-1/2 inches to 0") that does not start a word (PCRE
+  # lookahead), so wrapped narrative such as "wax- like" or "struc- ture" is not a horizon
+  hz.rule.no.bottom <- "([\\^\\'\\\"`\\/a-zA-Z0-9]+(?: and [\\^\\'\\\"`\\/a-zA-Z0-9]+)?)\\s*[-=\u2014]+?\\s*((?:\\.?[0-9]|[Ol]+(?![A-Za-z]))[Ol0-9./ ]*)\\s*(inche?s?|in|cm|centimeters?)?\\s*([toTO0\\-]+)?\\s*([Ol0-9./ ]+)?\\s*(inche?s?|in|cm|centimeters?)?"
 
   ## default encoding of colors: Toggle dry/moist assumption
   ##
@@ -359,7 +364,7 @@
   tp <- tp[nzchar(trimws(tp))]
 
   # ID starting lines of horizon information
-  hz.idx <- sort(unique(c(grep(hz.rule, tp), grep(hz.rule.no.bottom, tp))))
+  hz.idx <- sort(unique(c(grep(hz.rule, tp), grep(hz.rule.no.bottom, tp, perl = TRUE))))
 
   # the first line of the TYPICAL PEDON section should not appear in this index
   first.line.flag <- which(hz.idx == 1)
@@ -424,6 +429,9 @@
       h[c(3,5)] <- gsub("l", "1", h[c(3,5)], fixed=TRUE)
       h <- h[c(2:3,5:6)]
     }
+
+    # newer OSDs mark horizons as "^A--0 to 12 centimeters"; the caret is not part of the designation
+    h[1] <- gsub("^", "", h[1], fixed = TRUE)
 
     # apply a filter so horizon data with no horizon designation skip
     if (!is.na(h[1]) && grepl("[OABCDELMRVWbcxw]", h[1])) {

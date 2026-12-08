@@ -103,7 +103,7 @@ validateOSD <- function(logfile, filepath) {
   }
 
   ser.raw.idx <- grep("SERIES$", raw)[1]
-  tax.raw.idx <- grep("TAXONOMIC CLASS[:]", raw)[1]
+  tax.raw.idx <- grep("TAXONOMIC CLASS[:]|^Taxonomic [Cc]lass ?[:]", raw)[1]
   brief.desc.idx <- which(1:length(raw) > ser.raw.idx &
                             1:length(raw) < tax.raw.idx)
 
@@ -114,6 +114,9 @@ validateOSD <- function(logfile, filepath) {
   } else {
     brief.desc <- NA
   }
+
+  # after the brief description is split off, so its text is not changed
+  raw <- .normalizeOSDHeadings(raw)
 
   # this should be the last line in OSD
   raw.max.idx <- grep("^U\\. ?S\\. ?A\\.$", raw)
@@ -363,6 +366,36 @@ validateOSD <- function(logfile, filepath) {
   rez2[is.na(names(rez2))] <- NULL
 
   return(rez2)
+}
+
+#' Upper-case mixed-case OSD section headings
+#'
+#' Newer OSDs use title-case headings such as "Type Location:" and
+#' "Range in Characteristics:". Section detection in `validateOSD()` expects
+#' upper-case headings, so convert the heading label (not the text after the
+#' colon) of known canonical sections to upper case.
+#'
+#' @param x _character_ vector of trimmed OSD lines
+#' @return `x` with known section heading labels in upper case
+#' @keywords internal
+#' @noRd
+.normalizeOSDHeadings <- function(x) {
+  # "Typical Pedon" is left alone: validateOSD() already matches its mixed-case forms
+  headings <- paste0(
+    "^((?:taxonomic class|type location|range (?:in|of) characteristics|",
+    "competing series|geographic(?:al)? settings?|geographically associated soils|",
+    "drainage and (?:permeability|saturated hydraulic conductivity)|",
+    "use and vegetation|distribution and extent|",
+    "(?:mlra )?soil survey regional office[a-z() ]*responsible|",
+    "series (?:established|proposed)|remarks|",
+    "diagnostic horizons and other features recognized|",
+    "additional data|tabular series data)\\s*:)"
+  )
+  m <- regexpr(headings, x, ignore.case = TRUE, perl = TRUE)
+  i <- which(m > 0)
+  len <- attr(m, "match.length")[i]
+  x[i] <- paste0(toupper(substr(x[i], 1, len)), substring(x[i], len + 1))
+  x
 }
 
 #' Convert OSD plaintext to JSON using NSSH structural elements
